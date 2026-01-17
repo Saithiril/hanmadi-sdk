@@ -1,0 +1,15 @@
+public enum ApplicationError: String, Sendable {
+    case unauthorized = "Unauthorized"
+    case forbidden = "Forbidden"
+    case notFound = "Not Found"
+    case badRequest = "Bad Request"
+    case internalServerError = "Internal Server Error"
+    case unprocessableEntity = "Unprocessable Entity"
+    case conflict = "Conflict"
+    case tooManyRequests = "Too Many Requests"
+    case gatewayTimeout = "Gateway Timeout"
+    case serviceUnavailable = "Service Unavailable"
+    case badGateway = "Bad Gateway"
+    case networkAuthenticationRequired = "Network Authentication Required"
+    case frimiumAlreadyActivated = "Frimium Was Activated"
+}
